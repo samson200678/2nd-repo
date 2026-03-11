@@ -12,5 +12,5 @@ code .
 git add .
 git commit "feat:add textfile.md"
 git remote add origin git@github.com:samson200678/2nd-repo.git
-git main -m
+git main -M
 git push -u
